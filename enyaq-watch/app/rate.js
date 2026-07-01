@@ -320,7 +320,7 @@ function main() {
     grade: r.band.grade,
     verdict: r.band.verdict,
     fair: r.fair,
-    active: !/sold|withdrawn/i.test(car.status || ""),
+    active: !INACTIVE.test(car.status || ""),
     status: car.status || "active",
     flags: r.flags,
     notes: car.notes || "",

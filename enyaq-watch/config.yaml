@@ -1,5 +1,5 @@
 name: Enyaq Deal Watch
-version: "1.0.0"
+version: "1.0.1"
 slug: enyaq_watch
 description: Daily Skoda Enyaq AutoTrader watch — rates new listings and emails you.
 url: "https://www.autotrader.co.uk/"
@@ -15,7 +15,7 @@ map:
 options:
   gmail_user: ""
   gmail_app_password: ""
-  email_to: ""
+  email_to: "davecaldeira@gmail.com"
   interval_hours: 4
   search_url: "https://www.autotrader.co.uk/car-search?battery-range=OVER_300&channel=cars&flrfc=1&make=Skoda&maximum-mileage=70000&model=Enyaq&postcode=SO50%207LR&price-to=20000&sort=relevance"
 schema:
